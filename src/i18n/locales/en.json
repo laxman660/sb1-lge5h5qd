@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "categories": "Categories",
+    "ceo": "CEO",
+    "contact": "Contact / Ads"
+  },
+  "hero": {
+    "welcome": "WELCOME TO PR TV NEWS CHANNEL",
+    "tagline": "People's Voice • Local Stories • Real Issues",
+    "description": "We cover Political, Sports, Interviews, Crime, Government Schemes, Events and Local News with photos and videos."
+  },
+  "live": "LIVE",
+  "weCover": {
+    "title": "What We Cover",
+    "politics": "Politics",
+    "sports": "Sports",
+    "interviews": "Interviews",
+    "crime": "Crime",
+    "schemes": "Government Schemes",
+    "events": "Local Events",
+    "business": "Business / Shops",
+    "social": "Social Activities"
+  },
+  "ceo": {
+    "title": "Meet Our CEO",
+    "name": "T. Chandra Mouli",
+    "role": "CEO – PR TV NEWS",
+    "from": "From: Dattayipally",
+    "description": "With a strong connection to the people of Wanaparthy district and nearby mandals, T. Chandra Mouli leads PR TV News to highlight local issues, public voice, achievements and social awareness with responsibility.",
+    "phone": "Phone"
+  },
+  "ads": {
+    "title": "Advertising & Channel Information",
+    "channelInfo": "Available on City Digital Set Top Box — Channel Number: 13",
+    "description": "For short-term ads like birthday wishes, event greetings, local business promotions, and political campaigns, contact us today.",
+    "birthday": "Birthday / Personal Wishes Ads",
+    "business": "Business & Shop Ads",
+    "events": "Event & Program Coverage",
+    "contactBtn": "Contact for Ad"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "email": "Email",
+    "phone": "Phone",
+    "office": "Office Location",
+    "brandCollab": "For brand collaborations, advertisements, and news coverage, contact PR TV News.",
+    "followUs": "Follow us on social media for latest local updates and breaking news alerts.",
+    "submitNews": "If you have any important news or issues in your area, call or message us.",
+    "form": {
+      "name": "Your Name",
+      "phone": "Phone Number",
+      "message": "Your Message",
+      "submit": "Send Message"
+    }
+  },
+  "news": {
+    "latest": "Latest News",
+    "readMore": "Read More",
+    "share": "Share",
+    "back": "Back to News",
+    "translate": "Translate",
+    "uploadedOn": "Uploaded on",
+    "category": "Category"
+  }
+}
